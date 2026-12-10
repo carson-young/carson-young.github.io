@@ -42,7 +42,7 @@ export default function Page() {
                 delay={BLUR_FADE_DELAY * 1.5}
                 className="text-sm text-muted-foreground md:text-base"
                 yOffset={8}
-                text={`Carson Young · 楊家信 · /jœːŋ kaː sɵn/`}
+                text={`Carson Young`}
               />
               <BlurFadeText
                 className="max-w-[600px] text-muted-foreground md:text-xl"
